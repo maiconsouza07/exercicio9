@@ -1,0 +1,8 @@
+FICHA DE PERSONAGEM
+Nome: lu
+Raça: ELFO
+Classe: GUERREIRO
+Atributos:
+  Força: 5
+  Destreza: 2
+  Inteligência: 1
